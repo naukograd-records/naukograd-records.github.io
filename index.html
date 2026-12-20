@@ -1,0 +1,476 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://w3.org">
+<html xmlns="http://w3.org">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Naukograd Records | Главная</title>
+    <style type="text/css">
+      body {
+        font:
+          12pt Arial,
+          Helvetica,
+          sans-serif;
+        line-height: 1.5;
+        background: #333333;
+        color: #dcdcdc;
+        margin: 20px 0;
+      }
+      h2 {
+        font-size: 15pt;
+        color: #ddd01b;
+        margin-top: 1.4em;
+        margin-bottom: 0.3em;
+      }
+      h2.first {
+        margin-top: 0;
+      }
+      #container {
+        width: 900px;
+        margin: 0 auto;
+      }
+      #logo-box {
+        margin-bottom: 10px;
+      }
+      #logo-box img {
+        display: block;
+        border: 0;
+      }
+      #content {
+        margin-right: 275px;
+        padding: 25px 30px;
+        background: #141414;
+      }
+      #content p {
+        margin-top: 0.4em;
+        margin-bottom: 1em;
+      }
+      #sidebar {
+        float: right;
+        width: 220px;
+        padding: 20px;
+        background: #b3a420;
+      }
+      #sidebar p {
+        margin: 0 0 12px 0;
+      }
+      #sidebar p.last {
+        margin-bottom: 0;
+      }
+      #sidebar a {
+        color: #ffffff;
+        font-weight: bold;
+      }
+      #footer {
+        clear: both;
+        background: #be3016;
+        color: #ddd01b;
+        padding: 12px 30px;
+        margin-top: 20px;
+        font-size: 11pt;
+      }
+
+      /* Карточка релиза */
+      .release-card {
+        border-top: 1px solid #333333;
+        padding-top: 20px;
+        margin-top: 15px;
+      }
+      .release-top {
+        overflow: hidden;
+        margin-bottom: 18px;
+      }
+      .release-cover {
+        float: left;
+        width: 180px;
+        height: 180px;
+        border: 1px solid #444444;
+        display: block;
+        cursor: pointer;
+      }
+      .release-cover:hover {
+        border-color: #ddd01b;
+      }
+      .release-info {
+        margin-left: 200px;
+      }
+      .release-title {
+        font-size: 16pt;
+        font-weight: bold;
+        color: #ddd01b;
+        margin: 0 0 8px 0;
+      }
+      .release-meta {
+        color: #a8a8a8;
+        font-size: 11pt;
+        margin: 0 0 12px 0;
+      }
+      .tracklist-title {
+        color: #ddd01b;
+        font-weight: bold;
+        font-size: 11pt;
+        margin: 0 0 8px 0;
+      }
+      .tracklist {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 11pt;
+      }
+      .tracklist td {
+        padding: 5px 4px;
+        border-bottom: 1px solid #262626;
+        color: #dcdcdc;
+      }
+      .tracklist td.track-num {
+        width: 28px;
+        color: #888888;
+      }
+      .tracklist td.track-time {
+        text-align: right;
+        color: #a8a8a8;
+        width: 55px;
+      }
+
+      /* Компактное форумное окно */
+      #forum-viewer {
+        display: none;
+        position: fixed;
+        top: 60px;
+        left: 50%;
+        width: 540px;
+        margin-left: -272px;
+        background: #1c1c1c;
+        border: 2px solid #b3a420;
+        z-index: 999;
+      }
+      .fv-header {
+        background: #b3a420;
+        color: #141414;
+        padding: 5px 10px;
+        font-size: 10pt;
+        font-weight: bold;
+        overflow: hidden;
+      }
+      .fv-title {
+        float: left;
+      }
+      .fv-close {
+        float: right;
+        color: #141414;
+        text-decoration: none;
+        background: #ddd01b;
+        padding: 0 6px;
+        border: 1px solid #141414;
+      }
+      .fv-close:hover {
+        background: #be3016;
+        color: #ffffff;
+      }
+      .fv-body {
+        padding: 12px;
+        text-align: center;
+        background: #141414;
+      }
+      #fv-main-img {
+        max-width: 510px;
+        max-height: 420px;
+        border: 1px solid #333333;
+      }
+      #fv-caption {
+        margin: 8px 0 0 0;
+        font-size: 10pt;
+        color: #a8a8a8;
+      }
+      .fv-footer {
+        background: #222222;
+        border-top: 1px solid #333333;
+        padding: 8px 10px;
+        overflow: hidden;
+        font-size: 10pt;
+      }
+      .fv-thumbs {
+        float: left;
+      }
+      .fv-thumbs img {
+        width: 38px;
+        height: 38px;
+        border: 1px solid #555555;
+        margin-right: 6px;
+        cursor: pointer;
+        vertical-align: middle;
+      }
+      .fv-thumbs img.active {
+        border: 2px solid #ddd01b;
+      }
+      .fv-nav {
+        float: right;
+        padding-top: 7px;
+      }
+      .fv-nav a {
+        color: #ddd01b;
+        text-decoration: none;
+        border: 1px solid #444444;
+        background: #141414;
+        padding: 3px 8px;
+        margin-left: 4px;
+      }
+      .fv-nav a:hover {
+        background: #b3a420;
+        color: #141414;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="logo-box">
+        <img src="naukograd.svg" alt="Naukograd Records" width="300" />
+      </div>
+
+      <div id="sidebar">
+        <p><a href="index.html">Главная</a></p>
+        <p class="last"><a href="indexnauko.html">О проекте</a></p>
+      </div>
+
+      <div id="content">
+        <h2 class="first">
+          Добро пожаловать в официальный сайт Naukograd Records!
+        </h2>
+        <p>Здесь собраны все релизы нет-лейбла в открытом доступе.</p>
+
+        <h2>Релизы:</h2>
+        <div class="release-card">
+          <div class="release-top">
+            <img
+              src="Hui.jpg"
+              width="180"
+              height="180"
+              alt="Обложка релиза Слушай мои бредни"
+              title="Нажмите для просмотра обложек"
+              class="release-cover"
+              onclick="openViewer(0)"
+            />
+            <div class="release-info">
+              <p class="release-title">МС Аристовский — Слушай мои бредни</p>
+              <p class="release-meta">
+                Формат: EP &middot; Год: 2026 &middot; Каталог: NR-001 &middot;
+                Длительность: 10:41
+              </p>
+              <p>
+                Дебютный EP-альбом в жанре абстрактного бум-бэпа и андеграунд
+                неформатного хип-хопа. Грязный олдскульный звук, игра слов и
+                сатира.
+              </p>
+              
+              <p
+                style="
+                  margin-top: 15px;
+                  padding-top: 10px;
+                  border-top: 1px solid #333;
+                  font-size: 14px;
+                "
+              >
+                <strong style="color: #e5c100">Слушать / Скачать:</strong>
+                <a
+                  href="https://mcaristovski.bandcamp.com/album/ep"
+                  target="_blank"
+                  style="color: #d3d3d3; margin-left: 6px"
+                  >Bandcamp</a
+                >
+                |
+                <a
+                  href="https://soundcloud.com/mcaristovski/sets/slushajmoibredni"
+                  target="_blank"
+                  style="color: #d3d3d3"
+                  >SoundCloud</a
+                >
+                |
+                <a
+                  href="https://vk.ru/music/playlist/-243855833_1_d38170820c967ca849"
+                  target="_blank"
+                  style="color: #d3d3d3"
+                  >VK</a
+                >
+                |
+                <a
+                  href="https://www.youtube.com/watch?v=gTXhA7FiSIM&list=RDgTXhA7FiSIM&start_radio=1"
+                  target="_blank"
+                  style="color: #d3d3d3"
+                  >YouTube</a
+                >
+                
+              </p>
+              <p
+                style="
+                  margin-top: 15px;
+                  padding-top: 10px;
+                  border-top: 1px solid #333;
+                  font-size: 14px;
+                "
+              >
+                <strong style="color: #e5c100">Читать текста:</strong>
+                <a
+                  href="https://genius.com/artists/Mc-aristovskiy"
+                  target="_blank"
+                  style="color: #d3d3d3; margin-left: 6px"
+                  >Genius</a
+                >
+              </p>
+            </div>
+          </div>
+
+          <p class="tracklist-title">Треклист:</p>
+          <table class="tracklist">
+            <tr>
+              <td class="track-num">01.</td>
+              <td>Интро</td>
+              <td class="track-time">01:23</td>
+            </tr>
+            <tr>
+              <td class="track-num">02.</td>
+              <td>В Автобусе</td>
+              <td class="track-time">02:42</td>
+            </tr>
+            <tr>
+              <td class="track-num">03.</td>
+              <td>бреднинапозитиве</td>
+              <td class="track-time">02:19</td>
+            </tr>
+            <tr>
+              <td class="track-num">04.</td>
+              <td>Ахинея</td>
+              <td class="track-time">02:37</td>
+            </tr>
+            <tr>
+              <td class="track-num">05.</td>
+              <td>Шмотьё говно (Аутро)</td>
+              <td class="track-time">01:38</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div id="footer">
+        &copy; &#8471; 2026 Naukograd Records. Все права защищены.
+      </div>
+    </div>
+
+    <!-- Компактное окно просмотра вложений -->
+    <div id="forum-viewer">
+      <div class="fv-header">
+        <span class="fv-title">Просмотр обложки — NR-001</span>
+        <a
+          href="#close"
+          class="fv-close"
+          onclick="
+            closeViewer();
+            return false;
+          "
+          >X</a
+        >
+      </div>
+      <div class="fv-body">
+        <div>
+          <img id="fv-main-img" src="Hui.jpg" alt="Обложка" />
+        </div>
+        <p id="fv-caption">Лицевая обложка (1 из 2)</p>
+      </div>
+      <div class="fv-footer">
+        <div class="fv-thumbs" id="fv-thumbs-box">
+          <img
+            src="Hui.jpg"
+            alt="Лицевая обложка"
+            class="active"
+            onclick="openViewer(0)"
+          />
+          <img
+            src="bredniback.jpeg"
+            alt="Задняя обложка"
+            onclick="openViewer(1)"
+          />
+        </div>
+        <div class="fv-nav">
+          <a
+            href="#prev"
+            onclick="
+              stepViewer(-1);
+              return false;
+            "
+            >&laquo; Пред.</a
+          >
+          <a
+            href="#next"
+            onclick="
+              stepViewer(1);
+              return false;
+            "
+            >След. &raquo;</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+      //<![CDATA[
+      var releaseFiles = [
+        { src: "Hui.jpg", title: "Лицевая обложка" },
+        { src: "bredniback.jpeg", title: "Задняя обложка / Треклист" },
+      ];
+      var activeSlide = 0;
+
+      function openViewer(idx) {
+        activeSlide = idx;
+        var viewer = document.getElementById("forum-viewer");
+        var img = document.getElementById("fv-main-img");
+        var cap = document.getElementById("fv-caption");
+        var thumbs = document
+          .getElementById("fv-thumbs-box")
+          .getElementsByTagName("img");
+
+        img.src = releaseFiles[activeSlide].src;
+        cap.innerHTML =
+          releaseFiles[activeSlide].title +
+          " (" +
+          (activeSlide + 1) +
+          " из " +
+          releaseFiles.length +
+          ")";
+
+        for (var i = 0; i < thumbs.length; i++) {
+          thumbs[i].className = i === activeSlide ? "active" : "";
+        }
+
+        viewer.style.display = "block";
+      }
+
+      function stepViewer(dir) {
+        var next = activeSlide + dir;
+        if (next < 0) {
+          next = releaseFiles.length - 1;
+        }
+        if (next >= releaseFiles.length) {
+          next = 0;
+        }
+        openViewer(next);
+      }
+
+      function closeViewer() {
+        document.getElementById("forum-viewer").style.display = "none";
+      }
+
+      document.onkeydown = function (e) {
+        var evt = e || window.event;
+        var isOpen =
+          document.getElementById("forum-viewer").style.display === "block";
+        if (!isOpen) {
+          return;
+        }
+        if (evt.keyCode === 27) {
+          closeViewer();
+        } else if (evt.keyCode === 37) {
+          stepViewer(-1);
+        } else if (evt.keyCode === 39) {
+          stepViewer(1);
+        }
+      };
+      //]]>
+    </script>
+  </body>
+</html>

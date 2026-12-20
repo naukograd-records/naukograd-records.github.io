@@ -1,0 +1,311 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://w3.org">
+<html xmlns="http://w3.org">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Naukograd Records | О проекте</title>
+    <style type="text/css">
+      body {
+        font:
+          12pt Arial,
+          Helvetica,
+          sans-serif;
+        line-height: 1.5;
+        background: #333333;
+        color: #dcdcdc;
+        margin: 20px 0;
+      }
+      h2 {
+        font-size: 15pt;
+        color: #ddd01b;
+        margin-top: 1.4em;
+        margin-bottom: 0.3em;
+      }
+      h2.first {
+        margin-top: 0;
+      }
+      #container {
+        width: 900px;
+        margin: 0 auto;
+      }
+      #logo-box {
+        margin-bottom: 10px;
+      }
+      #logo-box img {
+        display: block;
+        border: 0;
+      }
+      #content {
+        margin-right: 275px;
+        padding: 25px 30px;
+        background: #141414;
+      }
+      #content p {
+        margin-top: 0.4em;
+        margin-bottom: 1em;
+      }
+      #sidebar {
+        float: right;
+        width: 220px;
+        padding: 20px;
+        background: #b3a420;
+      }
+      #sidebar p {
+        margin: 0 0 12px 0;
+      }
+      #sidebar p.last {
+        margin-bottom: 0;
+      }
+      #sidebar a {
+        color: #ffffff;
+        font-weight: bold;
+      }
+      #footer {
+        clear: both;
+        background: #be3016;
+        color: #ddd01b;
+        padding: 12px 30px;
+        margin-top: 20px;
+        font-size: 11pt;
+      }
+
+      /* Карточка релиза */
+      .release-card {
+        border-top: 1px solid #333333;
+        padding-top: 20px;
+        margin-top: 15px;
+      }
+      .release-top {
+        overflow: hidden;
+        margin-bottom: 18px;
+      }
+      .release-cover {
+        float: left;
+        width: 180px;
+        height: 180px;
+        border: 1px solid #444444;
+        display: block;
+        cursor: pointer;
+      }
+      .release-cover:hover {
+        border-color: #ddd01b;
+      }
+      .release-info {
+        margin-left: 200px;
+      }
+      .release-title {
+        font-size: 16pt;
+        font-weight: bold;
+        color: #ddd01b;
+        margin: 0 0 8px 0;
+      }
+      .release-meta {
+        color: #a8a8a8;
+        font-size: 11pt;
+        margin: 0 0 12px 0;
+      }
+      .tracklist-title {
+        color: #ddd01b;
+        font-weight: bold;
+        font-size: 11pt;
+        margin: 0 0 8px 0;
+      }
+      .tracklist {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 11pt;
+      }
+      .tracklist td {
+        padding: 5px 4px;
+        border-bottom: 1px solid #262626;
+        color: #dcdcdc;
+      }
+      .tracklist td.track-num {
+        width: 28px;
+        color: #888888;
+      }
+      .tracklist td.track-time {
+        text-align: right;
+        color: #a8a8a8;
+        width: 55px;
+      }
+
+      /* Компактное форумное окно */
+      #forum-viewer {
+        display: none;
+        position: fixed;
+        top: 60px;
+        left: 50%;
+        width: 540px;
+        margin-left: -272px;
+        background: #1c1c1c;
+        border: 2px solid #b3a420;
+        z-index: 999;
+      }
+      .fv-header {
+        background: #b3a420;
+        color: #141414;
+        padding: 5px 10px;
+        font-size: 10pt;
+        font-weight: bold;
+        overflow: hidden;
+      }
+      .fv-title {
+        float: left;
+      }
+      .fv-close {
+        float: right;
+        color: #141414;
+        text-decoration: none;
+        background: #ddd01b;
+        padding: 0 6px;
+        border: 1px solid #141414;
+      }
+      .fv-close:hover {
+        background: #be3016;
+        color: #ffffff;
+      }
+      .fv-body {
+        padding: 12px;
+        text-align: center;
+        background: #141414;
+      }
+      #fv-main-img {
+        max-width: 510px;
+        max-height: 420px;
+        border: 1px solid #333333;
+      }
+      #fv-caption {
+        margin: 8px 0 0 0;
+        font-size: 10pt;
+        color: #a8a8a8;
+      }
+      .fv-footer {
+        background: #222222;
+        border-top: 1px solid #333333;
+        padding: 8px 10px;
+        overflow: hidden;
+        font-size: 10pt;
+      }
+      .fv-thumbs {
+        float: left;
+      }
+      .fv-thumbs img {
+        width: 38px;
+        height: 38px;
+        border: 1px solid #555555;
+        margin-right: 6px;
+        cursor: pointer;
+        vertical-align: middle;
+      }
+      .fv-thumbs img.active {
+        border: 2px solid #ddd01b;
+      }
+      .fv-nav {
+        float: right;
+        padding-top: 7px;
+      }
+      .fv-nav a {
+        color: #ddd01b;
+        text-decoration: none;
+        border: 1px solid #444444;
+        background: #141414;
+        padding: 3px 8px;
+        margin-left: 4px;
+      }
+      .fv-nav a:hover {
+        background: #b3a420;
+        color: #141414;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="logo-box">
+        <img src="naukograd.svg" alt="Naukograd Records" width="300" />
+      </div>
+
+      <div id="sidebar">
+        <p><a href="index.html">Главная</a></p>
+        <p class="last"><a href="indexnauko.html">О проекте</a></p>
+      </div>
+
+      <div id="content">
+        <h2 class="first">О Проекте</h2>
+        <p>
+          Naukograd Records — серпуховский нет-лейбл, основанный в 2026 году.
+          Дата запуска: 19.12.2026.
+        </p>
+        <p>
+          Нет-лейбл основан рэпером и битмейкером МС Аристовским. Суть лейбла
+          заключается в распространении независимого хип-хопа (андеграундный,
+          абстрактный, неформатный, экспериментальный, альтернативный, бум-бэп).
+        </p>
+        <p>На главной странице вы найдете все релизы</p>
+        <div class="release-card">
+          <div class="release-top">
+            <div class="release-info"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="footer">
+        &copy; &#8471; 2026 Naukograd Records. Все права защищены.
+      </div>
+    </div>
+
+    <!-- Компактное окно просмотра вложений -->
+    <div id="forum-viewer">
+      <div class="fv-header">
+        <span class="fv-title">Просмотр обложки — NR-001</span>
+        <a
+          href="#close"
+          class="fv-close"
+          onclick="
+            closeViewer();
+            return false;
+          "
+          >X</a
+        >
+      </div>
+      <div class="fv-body">
+        <div>
+          <img id="fv-main-img" src="Hui.jpg" alt="Обложка" />
+        </div>
+        <p id="fv-caption">Лицевая обложка (1 из 2)</p>
+      </div>
+      <div class="fv-footer">
+        <div class="fv-thumbs" id="fv-thumbs-box">
+          <img
+            src="Hui.jpg"
+            alt="Лицевая обложка"
+            class="active"
+            onclick="openViewer(0)"
+          />
+          <img
+            src="bredniback.jpeg"
+            alt="Задняя обложка"
+            onclick="openViewer(1)"
+          />
+        </div>
+        <div class="fv-nav">
+          <a
+            href="#prev"
+            onclick="
+              stepViewer(-1);
+              return false;
+            "
+            >&laquo; Пред.</a
+          >
+          <a
+            href="#next"
+            onclick="
+              stepViewer(1);
+              return false;
+            "
+            >След. &raquo;</a
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -17,8 +17,7 @@
       h2 {
         font-size: 15pt;
         color: #ddd01b;
-        margin-top: 1.4em;
-        margin-bottom: 0.3em;
+        margin: 1.4em 0 0.3em 0;
       }
       h2.first {
         margin-top: 0;
@@ -40,8 +39,7 @@
         background: #141414;
       }
       #content p {
-        margin-top: 0.4em;
-        margin-bottom: 1em;
+        margin: 0.4em 0 1em 0;
       }
       #sidebar {
         float: right;
@@ -67,11 +65,12 @@
         margin-top: 20px;
         font-size: 11pt;
       }
-
-      /* Карточка релиза */
       .release-card {
         border-top: 1px solid #333333;
         padding-top: 20px;
+        margin-top: 25px;
+      }
+      .release-card.top-release {
         margin-top: 15px;
       }
       .release-top {
@@ -103,6 +102,18 @@
         font-size: 11pt;
         margin: 0 0 12px 0;
       }
+      .release-links {
+        margin-top: 12px;
+        padding-top: 8px;
+        border-top: 1px solid #333333;
+        font-size: 10.5pt;
+      }
+      .release-links strong {
+        color: #e5c100;
+      }
+      .release-links a {
+        color: #d3d3d3;
+      }
       .tracklist-title {
         color: #ddd01b;
         font-weight: bold;
@@ -128,8 +139,6 @@
         color: #a8a8a8;
         width: 55px;
       }
-
-      /* Компактное форумное окно */
       #forum-viewer {
         display: none;
         position: fixed;
@@ -159,10 +168,6 @@
         background: #ddd01b;
         padding: 0 6px;
         border: 1px solid #141414;
-      }
-      .fv-close:hover {
-        background: #be3016;
-        color: #ffffff;
       }
       .fv-body {
         padding: 12px;
@@ -212,10 +217,6 @@
         padding: 3px 8px;
         margin-left: 4px;
       }
-      .fv-nav a:hover {
-        background: #b3a420;
-        color: #141414;
-      }
     </style>
   </head>
   <body>
@@ -223,32 +224,111 @@
       <div id="logo-box">
         <img src="naukograd.svg" alt="Naukograd Records" width="300" />
       </div>
-
       <div id="sidebar">
         <p><a href="index.html">Главная</a></p>
         <p class="last"><a href="indexnauko.html">О проекте</a></p>
       </div>
-
       <div id="content">
         <h2 class="first">
-          Добро пожаловать в официальный сайт Naukograd Records!
+          Добро пожаловать на официальный сайт Naukograd Records!
         </h2>
         <p>Здесь собраны все релизы нет-лейбла в открытом доступе.</p>
-
         <h2>Релизы:</h2>
+
+        <div class="release-card top-release">
+          <div class="release-top">
+            <img
+              src="nr-002-1.jpeg"
+              width="180"
+              height="180"
+              alt="ТРУПАКЪ"
+              class="release-cover"
+              onclick="openViewer('nr002', 0)"
+            />
+            <div class="release-info">
+              <p class="release-title">МС Аристовский — ТРУПАКЪ</p>
+              <p class="release-meta">
+                Формат: EP &middot; Год: 2026 &middot; Каталог: NR-002 &middot;
+                Длительность: 08:13
+              </p>
+              <p>
+                Второй EP-альбом в жанре экспериментального абстрактного
+                бум-бэпа и неформата с элементами хорроркора. Индустриальные
+                синты Surge XT, чёрный юмор и сырой домашний звук.
+              </p>
+              <p class="release-links">
+                <strong>Слушать / Скачать:</strong>
+                <a href="https://mcaristovski.bandcamp.com/album/ep-2"
+                  >Bandcamp</a
+                >
+                |
+                <a href="https://soundcloud.com/mcaristovski/sets/trupak-ep"
+                  >SoundCloud</a
+                >
+                |
+                <a
+                  href="https://vk.ru/music/playlist/-243855833_2_791a1937b5a287f661"
+                  >VK</a
+                >
+                |
+                <a href="https://www.youtube.com/watch?v=M29KWoeovmQ"
+                  >YouTube</a
+                >
+              </p>
+              <p class="release-links">
+                <strong>Читать тексты:</strong>
+                <a href="https://genius.com/artists/Mc-aristovskiy">Genius</a>
+              </p>
+              <p class="release-links">
+                <strong>Каталог:</strong>
+                <a href="https://www.discogs.com/ru/release/39555257"
+                  >Discogs</a
+                >
+              </p>
+            </div>
+          </div>
+          <p class="tracklist-title">Треклист:</p>
+          <table class="tracklist">
+            <tr>
+              <td class="track-num">01.</td>
+              <td>фуфайка</td>
+              <td class="track-time">01:59</td>
+            </tr>
+            <tr>
+              <td class="track-num">02.</td>
+              <td>заброшка/морг</td>
+              <td class="track-time">02:04</td>
+            </tr>
+            <tr>
+              <td class="track-num">03.</td>
+              <td>сбрей брови, ч. 2</td>
+              <td class="track-time">01:12</td>
+            </tr>
+            <tr>
+              <td class="track-num">04.</td>
+              <td>андерграунд2027</td>
+              <td class="track-time">01:30</td>
+            </tr>
+            <tr>
+              <td class="track-num">05.</td>
+              <td>моцарт (аутро)</td>
+              <td class="track-time">01:25</td>
+            </tr>
+          </table>
+        </div>
+
         <div class="release-card">
           <div class="release-top">
             <img
               src="Hui.jpg"
               width="180"
               height="180"
-              alt="Обложка релиза Слушай мои бредни"
-              title="Нажмите для просмотра обложек"
+              alt="Слушай мои бредни"
               class="release-cover"
-              onclick="openViewer(0)"
+              onclick="openViewer('nr001', 0)"
             />
             <div class="release-info">
-              <p class="release-title">МС Аристовский — Слушай мои бредни</p>
+              <p class="release-title">МС Аристовский — СлушайМоиБредни</p>
               <p class="release-meta">
                 Формат: EP &middot; Год: 2026 &middot; Каталог: NR-001 &middot;
                 Длительность: 10:41
@@ -258,64 +338,40 @@
                 неформатного хип-хопа. Грязный олдскульный звук, игра слов и
                 сатира.
               </p>
-              
-              <p
-                style="
-                  margin-top: 15px;
-                  padding-top: 10px;
-                  border-top: 1px solid #333;
-                  font-size: 14px;
-                "
-              >
-                <strong style="color: #e5c100">Слушать / Скачать:</strong>
-                <a
-                  href="https://mcaristovski.bandcamp.com/album/ep"
-                  target="_blank"
-                  style="color: #d3d3d3; margin-left: 6px"
+              <p class="release-links">
+                <strong>Слушать / Скачать:</strong>
+                <a href="https://mcaristovski.bandcamp.com/album/ep"
                   >Bandcamp</a
                 >
                 |
                 <a
                   href="https://soundcloud.com/mcaristovski/sets/slushajmoibredni"
-                  target="_blank"
-                  style="color: #d3d3d3"
                   >SoundCloud</a
                 >
                 |
                 <a
                   href="https://vk.ru/music/playlist/-243855833_1_d38170820c967ca849"
-                  target="_blank"
-                  style="color: #d3d3d3"
                   >VK</a
                 >
                 |
                 <a
                   href="https://www.youtube.com/watch?v=gTXhA7FiSIM&list=RDgTXhA7FiSIM&start_radio=1"
-                  target="_blank"
-                  style="color: #d3d3d3"
                   >YouTube</a
                 >
-                
               </p>
-              <p
-                style="
-                  margin-top: 15px;
-                  padding-top: 10px;
-                  border-top: 1px solid #333;
-                  font-size: 14px;
-                "
-              >
-                <strong style="color: #e5c100">Читать текста:</strong>
+              <p class="release-links">
+                <strong>Читать тексты:</strong>
+                <a href="https://genius.com/albums/Mc-aristovskiy/Ep">Genius</a>
+              </p>
+              <p class="release-links">
+                <strong>Каталог:</strong>
                 <a
-                  href="https://genius.com/artists/Mc-aristovskiy"
-                  target="_blank"
-                  style="color: #d3d3d3; margin-left: 6px"
-                  >Genius</a
+                  href="https://www.discogs.com/ru/release/39551534-%D0%9C%D0%A1-%D0%90%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9-%D0%A1%D0%BB%D1%83%D1%88%D0%B0%D0%B9%D0%9C%D0%BE%D0%B8%D0%91%D1%80%D0%B5%D0%B4%D0%BD%D0%B8"
+                  >Discogs</a
                 >
               </p>
             </div>
           </div>
-
           <p class="tracklist-title">Треклист:</p>
           <table class="tracklist">
             <tr>
@@ -346,16 +402,14 @@
           </table>
         </div>
       </div>
-
       <div id="footer">
         &copy; &#8471; 2026 Naukograd Records. Все права защищены.
       </div>
     </div>
 
-    <!-- Компактное окно просмотра вложений -->
     <div id="forum-viewer">
       <div class="fv-header">
-        <span class="fv-title">Просмотр обложки — NR-001</span>
+        <span class="fv-title" id="fv-title">Просмотр обложки</span>
         <a
           href="#close"
           class="fv-close"
@@ -367,25 +421,11 @@
         >
       </div>
       <div class="fv-body">
-        <div>
-          <img id="fv-main-img" src="Hui.jpg" alt="Обложка" />
-        </div>
-        <p id="fv-caption">Лицевая обложка (1 из 2)</p>
+        <div><img id="fv-main-img" src="Hui.jpg" alt="Обложка" /></div>
+        <p id="fv-caption"></p>
       </div>
       <div class="fv-footer">
-        <div class="fv-thumbs" id="fv-thumbs-box">
-          <img
-            src="Hui.jpg"
-            alt="Лицевая обложка"
-            class="active"
-            onclick="openViewer(0)"
-          />
-          <img
-            src="bredniback.jpeg"
-            alt="Задняя обложка"
-            onclick="openViewer(1)"
-          />
-        </div>
+        <div class="fv-thumbs" id="fv-thumbs"></div>
         <div class="fv-nav">
           <a
             href="#prev"
@@ -409,46 +449,61 @@
 
     <script type="text/javascript">
       //<![CDATA[
-      var releaseFiles = [
-        { src: "Hui.jpg", title: "Лицевая обложка" },
-        { src: "bredniback.jpeg", title: "Задняя обложка / Треклист" },
-      ];
-      var activeSlide = 0;
+      var relData = {
+        nr002: {
+          code: "NR-002",
+          files: [
+            { src: "nr-002-1.jpeg", title: "Лицевая обложка" },
+            { src: "nr-002-2.png", title: "Задняя обложка / Треклист" },
+          ],
+        },
+        nr001: {
+          code: "NR-001",
+          files: [
+            { src: "Hui.jpg", title: "Лицевая обложка" },
+            { src: "bredniback.jpeg", title: "Задняя обложка / Треклист" },
+          ],
+        },
+      };
+      var curRel = "nr002",
+        curIdx = 0;
 
-      function openViewer(idx) {
-        activeSlide = idx;
-        var viewer = document.getElementById("forum-viewer");
-        var img = document.getElementById("fv-main-img");
-        var cap = document.getElementById("fv-caption");
-        var thumbs = document
-          .getElementById("fv-thumbs-box")
-          .getElementsByTagName("img");
-
-        img.src = releaseFiles[activeSlide].src;
-        cap.innerHTML =
-          releaseFiles[activeSlide].title +
-          " (" +
-          (activeSlide + 1) +
-          " из " +
-          releaseFiles.length +
-          ")";
-
-        for (var i = 0; i < thumbs.length; i++) {
-          thumbs[i].className = i === activeSlide ? "active" : "";
+      function openViewer(key, idx) {
+        curRel = key;
+        var r = relData[curRel],
+          box = document.getElementById("fv-thumbs"),
+          html = "";
+        for (var i = 0; i < r.files.length; i++) {
+          html +=
+            '<img src="' +
+            r.files[i].src +
+            '" alt="" onclick="showSlide(' +
+            i +
+            ')" />';
         }
+        box.innerHTML = html;
+        document.getElementById("fv-title").innerHTML =
+          "Просмотр обложки — " + r.code;
+        showSlide(idx);
+        document.getElementById("forum-viewer").style.display = "block";
+      }
 
-        viewer.style.display = "block";
+      function showSlide(idx) {
+        var f = relData[curRel].files;
+        curIdx = idx;
+        document.getElementById("fv-main-img").src = f[curIdx].src;
+        document.getElementById("fv-caption").innerHTML =
+          f[curIdx].title + " (" + (curIdx + 1) + " из " + f.length + ")";
+        var imgs = document
+          .getElementById("fv-thumbs")
+          .getElementsByTagName("img");
+        for (var i = 0; i < imgs.length; i++)
+          imgs[i].className = i === curIdx ? "active" : "";
       }
 
       function stepViewer(dir) {
-        var next = activeSlide + dir;
-        if (next < 0) {
-          next = releaseFiles.length - 1;
-        }
-        if (next >= releaseFiles.length) {
-          next = 0;
-        }
-        openViewer(next);
+        var len = relData[curRel].files.length;
+        showSlide((curIdx + dir + len) % len);
       }
 
       function closeViewer() {
@@ -457,20 +512,14 @@
 
       document.onkeydown = function (e) {
         var evt = e || window.event;
-        var isOpen =
-          document.getElementById("forum-viewer").style.display === "block";
-        if (!isOpen) {
+        if (document.getElementById("forum-viewer").style.display !== "block")
           return;
-        }
-        if (evt.keyCode === 27) {
-          closeViewer();
-        } else if (evt.keyCode === 37) {
-          stepViewer(-1);
-        } else if (evt.keyCode === 39) {
-          stepViewer(1);
-        }
+        if (evt.keyCode === 27) closeViewer();
+        else if (evt.keyCode === 37) stepViewer(-1);
+        else if (evt.keyCode === 39) stepViewer(1);
       };
       //]]>
     </script>
   </body>
 </html>
+
